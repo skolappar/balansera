@@ -265,7 +265,7 @@
 
   function rundaKlar() {
     S.skärm = "överlägg";
-    var procent = Math.round(100 * S.antalKlar / (RUNDA * S.runda));
+    var procent = Math.round(100 * S.antalKlar / RUNDA);
     spår("round_done", procent);
     säg("Rundan är klar. " + S.antalKlar + " av " + RUNDA + " balanserade.");
     visaOverlay(S.antalKlar >= RUNDA ? "firar" : "hejar",
@@ -303,7 +303,7 @@
     document.getElementById("startskarm").hidden = true;
     document.getElementById("spel").hidden = false;
     document.getElementById("overlay").hidden = true;
-    document.getElementById("rundtext").textContent = "Runda " + runda + " av 5";
+    document.getElementById("rundtext").textContent = "Runda " + runda;
     ritaStjärnor(); rita(); nästaLedtråd();
     kottenByt("glad");
     spår("round_start");
